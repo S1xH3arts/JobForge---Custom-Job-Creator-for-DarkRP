@@ -1,0 +1,9 @@
+ENT.Type = "anim"
+ENT.Base = "base_anim"
+ENT.PrintName = "JobForge NPC"
+ENT.Author = "Series Playboy"
+ENT.Spawnable = false
+ENT.AutomaticFrameAdvance = true
+ENT.PhysgunDisabled = true
+ENT.DisableDuplicator = true
+ENT.DoNotDuplicate = true
